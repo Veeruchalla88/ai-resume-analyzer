@@ -1,0 +1,22 @@
+skills = [
+    "python",
+    "sql",
+    "postgresql",
+    "machine learning",
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "streamlit",
+    "django",
+    "git",
+    "github",
+    "matplotlib",
+    "seaborn",
+    "flask",
+    "power bi",
+    "tableau",
+    "excel",
+    "tensorflow",
+    "keras",
+    "data analysis"
+]
